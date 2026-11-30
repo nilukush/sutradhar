@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-11-29T10:42:06.561Z",
+  "generatedAt": "2026-11-30T11:55:16.719Z",
   "articles": [
+    {
+      "id": "1539d382b94b76ea",
+      "title": "Inside Razorpay’s Ad Network: From Offline Campaigns to Real-Time Ad Serving",
+      "url": "https://engineering.razorpay.com/inside-razorpays-ad-network-from-offline-campaigns-to-real-time-ad-serving-ad64dcb8599c",
+      "sourceId": "razorpay",
+      "publishedAt": "2026-11-30T10:41:05.000Z",
+      "excerpt": "Contributor: Vikas kumar maurya The story of how a manually run ad operation became a platform that serves targeted, privacy-preserving ads on any surface (a partner app’s screen, our own checkout) at over 4,000 requests per second, battle-tested to 12,000, with anonymised,…",
+      "content": "Contributor: Vikas kumar maurya The story of how a manually run ad operation became a platform that serves targeted, privacy-preserving ads on any surface (a partner app’s screen, our own checkout) at over 4,000 requests per second, battle-tested to 12,000, with anonymised, non-traceable payment signals doing the targeting. Razorpay processes payments for millions of merchants, and for years the…",
+      "topics": [
+        "fintech-payments",
+        "backend",
+        "data-science",
+        "infrastructure"
+      ],
+      "authors": [
+        "Pankaj Chaudhary"
+      ]
+    },
+    {
+      "id": "f6ab56c9c1784490",
+      "title": "Tempest: Keeping a Network Boot on One Release",
+      "url": "https://tech.phonepe.com/tempest-keeping-a-network-boot-on-one-release",
+      "sourceId": "phonepe",
+      "publishedAt": "2026-11-30T03:49:38.000Z",
+      "excerpt": "Large server fleets are installed and reinstalled over the network. When a machine powers on, its firmware fetches a small boot program over TFTP, and that program pulls a kernel, an initial RAM disk, and configuration, sometimes switching to HTTP on the way. Meanwhile,…",
+      "content": "Large server fleets are installed and reinstalled over the network. When a machine powers on, its firmware fetches a small boot program over TFTP, and that…",
+      "topics": [
+        "fintech-payments",
+        "backend",
+        "scale",
+        "infrastructure"
+      ],
+      "authors": [
+        "akankshamishra"
+      ]
+    },
     {
       "id": "97f40fa7da92ec41",
       "title": "20s to 4s: How Query Categorization Fixed Text2SQL at Scale",
