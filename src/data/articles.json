@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-11-30T11:55:16.719Z",
+  "generatedAt": "2026-12-02T17:38:01.716Z",
   "articles": [
+    {
+      "id": "dc7ba665802e561b",
+      "title": "Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores",
+      "url": "https://medium.com/myntra-engineering/which-items-deserve-a-shelf-predicting-sell-through-for-quick-commerce-dark-stores-46775ea0e044",
+      "sourceId": "myntra",
+      "publishedAt": "2026-12-02T12:57:08.000Z",
+      "excerpt": "This is the first post in our series on machine learning for quick commerce division of Myntra. We begin with the foundational question every dark store intelligence system has to answer — which items deserve the few slots on its shelf ? Later posts will build on it with the…",
+      "content": "This is the first post in our series on machine learning for quick commerce division of Myntra. We begin with the foundational question every dark store intelligence system has to answer — which items deserve the few slots on its shelf ? Later posts will build on it with the other problems that come with keeping inventory close to the customer. In quick commerce, the most expensive real estate is…",
+      "topics": [
+        "backend",
+        "mobile",
+        "data-science"
+      ],
+      "authors": [
+        "Rohit Raj"
+      ]
+    },
     {
       "id": "1539d382b94b76ea",
       "title": "Inside Razorpay’s Ad Network: From Offline Campaigns to Real-Time Ad Serving",
