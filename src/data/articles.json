@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-02T17:38:01.716Z",
+  "generatedAt": "2026-12-08T13:30:18.467Z",
   "articles": [
+    {
+      "id": "aab89a7ddd74f0bc",
+      "title": "A CDN-Style Cache for Service-to-Service Calls: Pingap at Groww",
+      "url": "https://tech.groww.in/a-cdn-style-cache-for-service-to-service-calls-pingap-at-groww-f0d451c1310f",
+      "sourceId": "groww",
+      "publishedAt": "2026-12-08T07:13:28.000Z",
+      "excerpt": "Author: Deepak Tomar TL;DR Every order placed on Groww first asks one question: who is this user, in the identifiers the exchange and depository understand? That lookup runs at millions of requests a minute, and until recently every call went to a single backend service…",
+      "content": "Author: Deepak Tomar TL;DR Every order placed on Groww first asks one question: who is this user, in the identifiers the exchange and depository understand? That lookup runs at millions of requests a minute, and until recently every call went to a single backend service (user-service). We put a small, boring, very fast thing in front of it: a Pingap reverse proxy (built on Cloudflare’s Pingora)…",
+      "topics": [
+        "fintech-payments",
+        "backend",
+        "data-science"
+      ],
+      "authors": [
+        "Groww Engineering Team"
+      ]
+    },
     {
       "id": "dc7ba665802e561b",
       "title": "Which Items Deserve a Shelf? Predicting Sell-Through for Quick-Commerce Dark Stores",
