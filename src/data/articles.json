@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-08T13:30:18.467Z",
+  "generatedAt": "2026-12-14T15:52:10.486Z",
   "articles": [
+    {
+      "id": "5bf33d8607adfade",
+      "title": "The AI code reviewer that teaches itself: a 30-day update",
+      "url": "https://engineering.razorpay.com/the-ai-code-reviewer-that-teaches-itself-a-30-day-update-0c2d31d1be6e",
+      "sourceId": "razorpay",
+      "publishedAt": "2026-12-14T14:55:08.000Z",
+      "excerpt": "Five bots posted overlapping comments on every PR, and none learned from the human reviewers who caught what they missed. We replaced them with one structured reviewer and a weekly pipeline that feeds those catches back in. AI code review often plateaus. The bot comments quickly…",
+      "content": "Five bots posted overlapping comments on every PR, and none learned from the human reviewers who caught what they missed. We replaced them with one structured reviewer and a weekly pipeline that feeds those catches back in. AI code review often plateaus. The bot comments quickly and coverage looks broad on paper, but the comment log shows the same mistake across three consecutive PRs. A human…",
+      "topics": [
+        "fintech-payments",
+        "backend",
+        "data-science"
+      ],
+      "authors": [
+        "Archit Agarwal"
+      ]
+    },
     {
       "id": "aab89a7ddd74f0bc",
       "title": "A CDN-Style Cache for Service-to-Service Calls: Pingap at Groww",
