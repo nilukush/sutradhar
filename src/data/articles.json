@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-14T15:52:10.486Z",
+  "generatedAt": "2026-12-15T12:51:01.914Z",
   "articles": [
+    {
+      "id": "b467ea62664b867e",
+      "title": "A Practical Playbook for BigQuery Cost Forensics — Part 1 : What’s in Your Project?",
+      "url": "https://medium.com/walmartglobaltech/a-practical-playbook-for-bigquery-cost-forensics-part-1-whats-in-your-project-3fad89bd05e4",
+      "sourceId": "walmart-global-tech",
+      "publishedAt": "2026-12-15T00:08:02.000Z",
+      "excerpt": "Introduction Your billing dashboard shows the number. It doesn’t show you why. That’s the frustrating reality of BigQuery cost management at scale: the tools that charge you are not the same tools that explain the charge. You’re looking at a project with dozens of datasets,…",
+      "content": "Introduction Your billing dashboard shows the number. It doesn’t show you why. That’s the frustrating reality of BigQuery cost management at scale: the tools that charge you are not the same tools that explain the charge. You’re looking at a project with dozens of datasets, thousands of tables, and a billing line that just says “BigQuery” — and somewhere in that mass of data is the reason the…",
+      "topics": [
+        "data-science",
+        "platform",
+        "scale"
+      ],
+      "authors": [
+        "S M Nahian Al Sunny"
+      ]
+    },
     {
       "id": "5bf33d8607adfade",
       "title": "The AI code reviewer that teaches itself: a 30-day update",
