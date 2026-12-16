@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-15T12:51:01.914Z",
+  "generatedAt": "2026-12-16T18:08:51.166Z",
   "articles": [
+    {
+      "id": "5064bb39cc5dfb58",
+      "title": "Personalisation beyond the brink",
+      "url": "https://blog.hotstar.com/personalisation-beyond-the-brink-997f3bb62a59",
+      "sourceId": "jiohotstar",
+      "publishedAt": "2026-12-16T08:23:45.000Z",
+      "excerpt": "How we personalise for 70mn+ concurrent customers Enabling personalisation at 70+mn scale is a cost:benefit conversation. While the benefit is clear (customer love), the costs were significant. In this blog, we discuss how a thoughtful re-architecture helped us get past this…",
+      "content": "How we personalise for 70mn+ concurrent customers Enabling personalisation at 70+mn scale is a cost:benefit conversation. While the benefit is clear (customer love), the costs were significant. In this blog, we discuss how a thoughtful re-architecture helped us get past this hurdle and continue to provide a key capability (personalisation) for our customers, at scale.The Priority x Cost:Benefit…",
+      "topics": [
+        "scale",
+        "infrastructure",
+        "mobile"
+      ],
+      "authors": [
+        "Prasoon Jain"
+      ]
+    },
     {
       "id": "b467ea62664b867e",
       "title": "A Practical Playbook for BigQuery Cost Forensics — Part 1 : What’s in Your Project?",
