@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-17T00:23:21.062Z",
+  "generatedAt": "2026-12-17T13:32:04.795Z",
   "articles": [
+    {
+      "id": "126010fbafea2bb0",
+      "title": "Ads Rank Series — Part 1: Decoupling Banner Ranking onto a Sub-50 ms GPU Serving Stack",
+      "url": "https://medium.com/myntra-engineering/ads-rank-series-part-1-decoupling-banner-ranking-onto-a-sub-50-ms-gpu-serving-stack-bc6650ff826e",
+      "sourceId": "myntra",
+      "publishedAt": "2026-12-17T10:19:17.000Z",
+      "excerpt": "Why the first step toward better banners for window shoppers was to change nothing about how banners were ranked. A shopper who opens our homepage with nothing particular in mind gives a ranker very little to work with. There is no query. There is a scroll, a pause, perhaps a…",
+      "content": "Why the first step toward better banners for window shoppers was to change nothing about how banners were ranked. A shopper who opens our homepage with nothing particular in mind gives a ranker very little to work with. There is no query. There is a scroll, a pause, perhaps a tap. In the time it takes the page to load, the banner ranker has to choose, from up to about 2,000 eligible banners, the…",
+      "topics": [
+        "backend",
+        "mobile",
+        "data-science"
+      ],
+      "authors": [
+        "Vikram Garg"
+      ]
+    },
+    {
+      "id": "975e761cf2c8acf5",
+      "title": "From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0",
+      "url": "https://medium.com/myntra-engineering/from-120-engineer-days-to-7-upgrading-production-ranking-pipelines-to-spark-4-0-99afad0cc18c",
+      "sourceId": "myntra",
+      "publishedAt": "2026-12-17T10:18:47.000Z",
+      "excerpt": "From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0 with Zero Output Regressions The careful way to upgrade a pipeline fleet, one job at a time, is the way that breaks it. Every night, before the first window shopper opens the app, dozens of pipelines…",
+      "content": "From 120 Engineer-Days to 7: Upgrading Production Pipelines to Spark 4.0 with Zero Output Regressions The careful way to upgrade a pipeline fleet, one job at a time, is the way that breaks it. Every night, before the first window shopper opens the app, dozens of pipelines rebuild what our homepage rankers know: shopper preference vectors, banner and product embeddings, training frames, bandit…",
+      "topics": [
+        "backend",
+        "mobile",
+        "data-science"
+      ],
+      "authors": [
+        "Vikram Garg"
+      ]
+    },
     {
       "id": "d6958e97d91380ff",
       "title": "A Practical Playbook for BigQuery Cost Forensics — Part 2: Follow the Money",
