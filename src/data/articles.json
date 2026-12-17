@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-16T18:08:51.166Z",
+  "generatedAt": "2026-12-17T00:23:21.062Z",
   "articles": [
+    {
+      "id": "d6958e97d91380ff",
+      "title": "A Practical Playbook for BigQuery Cost Forensics — Part 2: Follow the Money",
+      "url": "https://medium.com/walmartglobaltech/a-practical-playbook-for-bigquery-cost-forensics-part-2-follow-the-money-231b8d230895",
+      "sourceId": "walmart-global-tech",
+      "publishedAt": "2026-12-17T00:05:23.000Z",
+      "excerpt": "Introduction If you worked through Part 1, you now have a stale table list, a staleness heat map per dataset, and a deletion savings estimate. That’s the storage side of the cost problem — the slow accumulator, the zombie data, the forgotten tables. Query cost is different. It’s…",
+      "content": "Introduction If you worked through Part 1, you now have a stale table list, a staleness heat map per dataset, and a deletion savings estimate. That’s the storage side of the cost problem — the slow accumulator, the zombie data, the forgotten tables. Query cost is different. It’s a daily variable, and on on-demand pricing, it registers immediately. Every unpartitioned table scan is a charge. Every…",
+      "topics": [
+        "data-science",
+        "platform",
+        "scale"
+      ],
+      "authors": [
+        "S M Nahian Al Sunny"
+      ]
+    },
     {
       "id": "5064bb39cc5dfb58",
       "title": "Personalisation beyond the brink",
