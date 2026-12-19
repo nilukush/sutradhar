@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T09:52:51.277Z",
+  "generatedAt": "2026-12-19T13:24:57.477Z",
   "articles": [
     {
       "id": "37b7cd6ca53b6b61",
       "title": "Securing Agentic Payments: How Tokens, Passkeys and Signed Intent Work",
       "url": "https://juspay.io/blog/securing-agentic-payments-how-tokens-passkeys-and-signed-intent-work",
       "sourceId": "juspay",
-      "publishedAt": "2026-12-18T07:03:11.000Z",
+      "publishedAt": "2026-12-18T14:03:57.000Z",
       "excerpt": "When a person pays online, a click, a card and an authentication step help establish who made the purchase and what they approved. When an AI agent pays on their behalf, those signals are no longer enough.",
       "content": "When a person pays online, a click, a card and an authentication step help establish who made the purchase and what they approved. When an AI agent pays on…",
       "topics": [
