@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-19T13:24:57.477Z",
+  "generatedAt": "2026-12-22T09:13:23.802Z",
   "articles": [
+    {
+      "id": "9725f6926398f499",
+      "title": "Where we put the lock-in boundary: rebuilding ShareChat's lakehouse in the open",
+      "url": "https://sharechat.com/blogs/engineering/where-we-put-the-lock-in-boundary-rebuilding-sharechat-s-lakehouse-in-the-open",
+      "sourceId": "sharechat",
+      "publishedAt": "2026-12-22T05:51:32.812Z",
+      "excerpt": "The four layers of lock-in, on Databricks and after the move. Compute shows the engines that read the lake's own tables. Our lakehouse takes in about 110 billion events a day and serves ranking, ML training data preparation",
+      "content": "The four layers of lock-in, on Databricks and after the move. Compute shows the engines that read the lake's own tables. Our lakehouse takes in about 110…",
+      "topics": [
+        "backend",
+        "data-science",
+        "mobile",
+        "ai-ml",
+        "infrastructure"
+      ],
+      "authors": [
+        "Brijesh Savaliya"
+      ]
+    },
     {
       "id": "37b7cd6ca53b6b61",
       "title": "Securing Agentic Payments: How Tokens, Passkeys and Signed Intent Work",
