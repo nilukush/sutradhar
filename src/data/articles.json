@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-22T16:59:54.709Z",
+  "generatedAt": "2026-12-24T11:44:42.028Z",
   "articles": [
+    {
+      "id": "b7e72f1c254781e0",
+      "title": "Agentic Commerce: Understanding the Shift and What It Means for the Payments Ecosystem",
+      "url": "https://juspay.io/blog/agentic-commerce-understanding-the-shift-and-what-it-means-for-the-payments-ecosystem",
+      "sourceId": "juspay",
+      "publishedAt": "2026-12-24T10:16:11.000Z",
+      "excerpt": "Explores the shift to AI-driven Agentic Commerce and how Juspay powers secure, verifiable infrastructure for this intent-based evolution.",
+      "content": "Explores the shift to AI-driven Agentic Commerce and how Juspay powers secure, verifiable infrastructure for this intent-based evolution.",
+      "topics": [
+        "fintech-payments",
+        "backend",
+        "ai-ml",
+        "infrastructure"
+      ],
+      "authors": []
+    },
     {
       "id": "37b7cd6ca53b6b61",
       "title": "Securing Agentic Payments: How Tokens, Passkeys and Signed Intent Work",
@@ -2419,22 +2435,6 @@
       "authors": [
         "Sagar Tekwani"
       ]
-    },
-    {
-      "id": "b7e72f1c254781e0",
-      "title": "Agentic Commerce: Understanding the Shift and What It Means for the Payments Ecosystem",
-      "url": "https://juspay.io/blog/agentic-commerce-understanding-the-shift-and-what-it-means-for-the-payments-ecosystem",
-      "sourceId": "juspay",
-      "publishedAt": "2026-05-08T11:17:02.000Z",
-      "excerpt": "Explores the shift to AI-driven Agentic Commerce and how Juspay powers secure, verifiable infrastructure for this intent-based evolution.",
-      "content": "Explores the shift to AI-driven Agentic Commerce and how Juspay powers secure, verifiable infrastructure for this intent-based evolution.",
-      "topics": [
-        "fintech-payments",
-        "backend",
-        "ai-ml",
-        "infrastructure"
-      ],
-      "authors": []
     },
     {
       "id": "534d8900db0c50b2",
